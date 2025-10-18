@@ -1,0 +1,83 @@
+.plans{
+    width:100%;
+    height: calc(100vh - 68px);
+    margin-top:70px;
+}
+.plans-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    max-width: 1200px;
+    margin:0 auto;
+    gap:20px;
+}
+.plan{
+    flex:0 0 370px;
+    height:500px;
+    min-height: 100%;
+    background-color: #FFF;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.plan-head{
+    text-align: center;
+    padding:20px 20px 20px 20px;
+    border-bottom: 1px solid #ECECEC;
+}
+.plan-head img {
+    display: block;
+    margin:0 auto;
+}
+.plan-head h2{
+    color:#6B6B6B;
+    font-size: 24px;
+    font-weight: 500;
+}
+.plan-head span{
+    font-size: 24px;
+    font-weight: 700;
+    color:#000;
+    font: inter;
+}
+.plan-head span sup{
+    font-size: 36px;
+    vertical-align: text-bottom;
+}
+.plan-desc{
+    padding:10px;
+}
+.plan-desc-list{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap:10px;
+  margin:14px 0px;
+}
+.plan-desc-list input[type="radio"]{
+    width:15px;
+    height: 15px;
+}
+.plan-desc-list p {
+    margin:0;
+    font-size: 12px;
+    font-weight: 400;
+}
+.planBtn button{
+    width: 350px;
+    background-color: #000;
+    color:#FFF;
+    text-align: center;
+    border: none;
+    outline: none;
+    height: 42px;
+    border-radius: 4px;
+    position: absolute;
+    bottom: 20px;
+}
+@media screen and (max-width:992px) {
+    .plan{
+        height: auto;
+        min-height: auto;
+    }
+}

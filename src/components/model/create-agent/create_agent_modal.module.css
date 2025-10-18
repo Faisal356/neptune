@@ -1,0 +1,39 @@
+.file-list input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+.file-list {
+  display: flex;
+  align-items: center;
+  gap:5px;
+}
+.file-list span{
+  margin-left: 10px;
+  vertical-align: text-top;
+}
+.files::-webkit-scrollbar {
+  width: 10px;
+}
+
+.files::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.files::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+.files::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+.files{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+.files label 
+.file-list{
+  display: flex;
+  align-items: center;
+  gap:15px;
+}

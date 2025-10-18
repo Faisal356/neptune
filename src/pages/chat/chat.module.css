@@ -1,0 +1,503 @@
+.chat {
+  border-radius: 8px;
+  overflow-y: auto;
+  margin-right: 10px;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #FFFFFF;
+  padding:20px 20px 60px 20px;
+  gap: 40px;
+  left:330px;
+  top:150px;
+  position: absolute;
+  border-radius: 8px;
+  height: 550px;
+} 
+.container {
+  position: fixed;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
+  top:80px;
+  z-index: 999;
+  width: 290px;
+  height: 48px;
+  border-radius: 20px;
+  background-color: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.containerClosed {
+  left:350px;
+}
+.containerOpen {
+  left:100px;
+}
+.container span:first-child{
+  width:50px;
+  height: 54px;
+  border-radius: 50%;
+  position: absolute;
+  top:-5px;
+  left:-22px;
+  background-color: #FFFFFF;
+}
+.container span:first-child > svg{
+  color:var(--main-color);
+  font-size: 24px;
+  position:absolute;
+  top:15px;
+  left:15px;
+}
+.container span:nth-child(2){
+  color: var(--main-color);
+  font-size: 16px;
+  margin-left:40px;
+  text-align: center;
+}
+
+.container > svg{
+  color:var(--main-color);
+  margin-right:20px;
+  font-size: 20px;
+}
+
+.agentList {
+  position: absolute;
+  left:360px;
+  top:114px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  min-height: 150px;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+  border:1px solid var(--light-main-color);
+  z-index: 99;
+  overflow-y: auto;
+  padding-left:0;
+}
+.agentList li {
+  background-color: #FFF;
+  height: 48px;
+  font-size: 18px;
+  padding:10px 20px;
+  color:var(--main-color);
+  transition: all 0.5s linear;
+  cursor: pointer;
+}
+.agentList li:hover{
+  background-color: var(--light-main-color);
+  color:#000;
+}
+.chat-list {
+ padding-bottom: 20px;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+ .chatOption{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap:50px;
+  min-height: 70vh;
+}
+.chatOption h4{
+  font-weight: 600;
+  font-size: 40px;
+  text-align: center;
+  line-height: 1.2;
+  color:var(--main-color);
+}
+.chatOption h2{
+  font-weight: 600;
+  font-size: 40px;
+  text-align: center;
+  line-height: 1.2;
+  color:#000;
+}
+.chatOption p {
+  display: block;
+  margin:0 auto;
+  max-width: 50%;
+  font-size: 20px;
+  text-align: center;
+}
+.chatSelect{
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  gap:40px;
+}
+.chatSelectArea{
+  padding:40px;
+  flex: 1 1 400px;
+  display: flex;
+  gap:25px;
+  cursor: pointer;
+  border:2px solid var(--light-main-color);
+}
+.chatCircle{
+  min-width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: var(--main-color);
+}
+.chatCircle > img {
+  display: block;
+  margin:0 auto;
+  padding:65px 0;
+  cursor: pointer;
+}
+.chatSelectDes p{
+  color:var(--text-gray-color);
+  width: 100%;
+  margin:0;
+  text-align: left;
+  margin-top:20px;
+}
+.chatSelectDes h2{
+  color:#000;
+  font-size: 24px;
+  text-align: left;
+}
+.prompt {
+  display: flex;
+  justify-content: flex-start;
+}
+.prompt img,
+.chats img {
+  align-self: flex-start;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+.prompt img {
+  margin-left:10px;
+}
+.prompt p,
+.chats p {
+  align-self: center;
+  font-size: 16px;
+  line-height: 1.8;
+  word-break: break-all;
+  white-space: pre-wrap;
+  color: #262626;
+  font-weight: 500;
+  padding-left: 15px;
+}
+.chats {
+  background-color: #ECECEC;
+  margin: 25px 0px;
+  padding:15px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.chats div:nth-child(1) {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.chats div:nth-child(2){
+  display: flex;
+  justify-content: flex-end;
+}
+.chats div:nth-child(2) img{
+  background-color: #FFF;
+  width:50px;
+  height: 50px;
+  border-radius: 50%;
+  display: inline-block;
+  padding:10px;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+.chats div:nth-child(2) img.active{
+   animation: pulse 1s infinite;
+   background-color: var(--main-color);
+}
+/* .chatSeperator{
+  border:3px solid var(--light-gray);
+  position: fixed;
+  bottom: 800px;
+  z-index: 9999;
+} */
+.promptArea {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  border:2px solid var(--light-main-color);
+  position: fixed;
+  bottom:10px;
+}
+.prompt-bg {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+.prompt-bg svg:first-child {
+  font-size: 28px;
+  width: 50px;
+  height: 50px;
+  color: var(--main-color);
+  margin-left:30px;
+}
+
+.prompt-bg svg {
+  font-size: 28px;
+}
+
+.prompt-bg input {
+  background: none;
+  outline: none;
+  border: none;
+  font-size: 16px;
+  padding: 0px 10px;
+  width: 100%;
+}
+
+.prompt-bg button {
+  background-color: var(--main-color);
+  height: 60px;
+  width: 56px;
+  padding: 12px;
+  margin: 0 30px 0 70px;
+  outline: none;
+  cursor: pointer;
+  border-radius: 50%;
+  justify-self: flex-end;
+}
+
+.play {
+  font-size: 16px;
+}
+
+.prompt-bg button > img {
+  display: block;
+  transform: rotate(45deg);
+}
+
+.chatSession {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.chatSession h2 {
+  font-size: 58px;
+}
+.chat::-webkit-scrollbar {
+  width: 10px;
+}
+
+.chat::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.chat::-webkit-scrollbar-thumb {
+  background: var(--main-color);
+  height: 50px;
+  border-radius: 8px;
+}
+
+.chat::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+@keyframes leftToRight {
+  0% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0.8;
+  }
+}
+
+.promptPlaceholder {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  align-items: center;
+}
+.promptPlaceholder div:first-child {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-top: 15px;
+  background-color: #dbdbdb;
+  animation: leftToRight 1s infinite alternate;
+}
+.promptPlaceholder div:last-child {
+  background-color: #dbdbdb;
+  animation: leftToRight 1s infinite alternate;
+  width: 96%;
+  height: 40px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+.chatsPlaceholder {
+  background-color: #dbdbdb;
+  animation: leftToRight 1s infinite alternate;
+  margin-top: 20px;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 15px;
+  width: 100%;
+  height: 200px;
+}
+.prompt-bg input::placeholder {
+  text-indent: 2px;
+}
+.voiceRecord{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  gap:20px;
+  border:1px solid #ECECEC;
+  border-radius: 8px;
+  margin:0 auto;
+  width: 500px;
+}
+.voiceRecord > svg {
+  font-size: 28px;
+  width: 50px;
+  height: 40px;
+  color:var(--main-color)
+}
+.wave-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.wave {
+  position: relative;
+  width: 5px;
+  height: 30px;
+  background: var(--main-color);
+  border-radius: 4px;
+  animation: wave 1.2s ease-in-out infinite;
+}
+.wave:nth-child(odd) {
+  animation-delay: 0.2s;
+}
+.wave:nth-child(even) {
+  animation-delay: 0.6s;
+}
+.wave:nth-child(odd) {
+  animation-delay: 0.4s;
+}
+.wave:nth-child(even) {
+  animation-delay: 0.2s;
+}
+.voiceRecord button {
+  background-color:#FF4D4F;
+  height: auto;
+  min-width: 25%;
+  padding: 12px 0px;
+  margin: 0px 20px 0px 0px;
+  outline: none;
+  cursor: pointer;
+  color:#FFFFFF;
+  border-radius: 8px;
+}
+
+@keyframes wave {
+  0%, 100% {
+    height: 10px;
+  }
+  50% {
+    height: 50px;
+  }
+}
+/* @media screen and (max-width: 1200px) {
+  .chat {
+    height: 60vh;
+  }
+  .chat-list{
+    margin-bottom: 40px;
+  }
+  .container{
+    top:40px;
+    left:100px;
+  }
+  .promptArea{
+    position: fixed;
+    right: 10px;
+    top: 87vh;
+    left:78px;
+  }
+  .prompt-bg > button{
+    width: 50px;
+    height: 30px;
+  }
+  .prompt-bg button > img{
+    width:15px;
+    height: 10px;
+  }
+  .prompt-bg input {
+    width: 100%;
+  }
+  .prompt-bg > svg {
+    margin-left: 10px;
+  }
+  .chatOption div > img {
+    display: block;
+  }
+  .chatOption div > img:last-child{
+    margin:20px auto;
+  }
+} */
+ @media screen and (max-width:1800px) {
+  .chatSelectArea{
+    flex-direction: column;
+    align-items: center;
+  }
+  .chatSelectDes h2{
+    text-align: center;
+  }
+  .chatSelectDes p{
+    text-align: center;
+    width: 100%;
+    margin:0 auto;
+  }
+ }
+@media screen and (max-width: 786px) {
+  .chatSelect{
+    flex-direction: column;
+  }
+  .chat{
+    height: auto;
+    top:180px;
+  }
+  .container{
+    top:120px;
+  }
+  .agentList{
+    position: absolute;
+    left:130px;
+  }
+}

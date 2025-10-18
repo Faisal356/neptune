@@ -1,0 +1,27 @@
+.bg-menu{
+    background-color:  rgba(255, 255, 255, 1);
+    position: absolute;
+    transform: translateX(-160px);
+    top:auto;
+    width: 170px;
+    height: auto;
+    z-index: 9999;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+.view_details{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+.view_details a{
+    text-align: left;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19.36px;
+    color:inherit;
+}
+.delet_rle{
+    border-top: 1px solid rgba(235, 235, 235, 1);
+    padding:15px;
+}

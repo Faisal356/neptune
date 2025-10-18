@@ -1,0 +1,150 @@
+.topbar{
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    left:0;
+    z-index: 999;
+    box-shadow: rgba(178, 178, 179, 0.25) 0px 5px 8px -2px, rgba(215, 213, 213, 0.3) 0px 5px 8px -2px;
+}
+
+.topbarWrapper{
+    height: 100%;
+    padding: 0px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    font-weight: bold;
+    font-size: 20px;
+    color: #000;
+    cursor: pointer;
+}
+.topLeft h1 {
+    font-weight: 700;
+    font-size: 19.5px;
+    text-transform: uppercase;
+}
+
+.topCenter {
+    display: flex;
+    padding-left: 12px;
+    height: 45px;
+    align-items: center;
+    background-color: var(--light-gray);
+    width: 500px;
+    border-radius: 8px;
+}
+
+.searchInput {
+    border: 0;
+    background-color: var(--light-gray);
+    width: 500px;
+    outline: none;
+}
+
+.topRight{
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+.topbarIconContainer{
+    position: relative;
+    cursor: pointer;
+    margin: 5px;
+}
+.topIconBadge{
+    position: absolute;
+    top: -5px;
+    right: 0px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+.topRight .profileImg{
+    display: flex;
+    align-items: center;
+    padding:5px 0px;
+    border-radius: 5px;
+    position: relative;
+    gap:15px;
+    cursor: pointer;
+}
+.topRight .profileImg > img:first-child {
+    width:100%;
+    height: 35px;
+    display: block;
+    margin: 0 10px;
+}
+.topRight .profileImg::before{
+    content:"";
+    position: absolute;
+    width:40px;
+    height: 40px;
+    z-index: -1;
+    border-radius: 50%;
+}
+.profileDropdown{
+  width:auto;
+  height: auto;
+  background-color: #FFF;
+  border:1px solid var(--light-gray);
+  position: absolute;
+  right:35px;
+  top:60px;
+}
+.profileItemMenu{
+    display: flex;
+    align-items: center;
+    padding:16px;
+    gap:12px;
+}
+.profileItemMenu > img {
+    width: 40px;
+    height: 40px;
+}
+.profileItem {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border-bottom: 1px solid var(--light-gray);
+    padding:6px 16px;
+}
+.profileItemData p {
+    font-size: 14px;
+}
+.profileItem > svg {
+    font-size: 20px;
+}
+.profileItem > h5{
+    font-size: 16px;
+    margin:10px;
+    font-weight: 500;
+}
+
+@media screen and (max-width:768px) {
+    .topbar{
+        height: 100px;
+    }
+    .topbarWrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+    }
+    .profileDropdown{
+        top:85px;
+        left:auto;
+        right: auto;
+    }
+}

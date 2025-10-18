@@ -1,0 +1,106 @@
+.pagination-content-dash {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 20px;
+}
+.page-item-dash span{
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  color:#000;
+}
+.pagination-content-dash nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pagination-content-dash nav ul .page-item-dash {
+  margin: 2px;
+}
+.pagination-content-dash nav ul .page-link {
+  display: block;
+  width: 40px;
+  padding: 0px 12px;
+  height: 36px;
+  line-height: 36px;
+  cursor: pointer;
+  background-color: #fff;
+  font-weight: 400;
+}
+.pagination-content-dash nav ul .page-link svg {
+  font-size: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding:0;
+  color:#626161;
+}
+.pagination-content-dash nav ul .page-link-number {
+  font-size: 14px;
+  display: block;
+  width: 40px;
+  padding: 0px 15px;
+  border: 1px solid #d9d9d9;
+  height: 36px;
+  line-height: 36px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.pagination-content-dash nav ul .active-page {
+  background-color: var(--main-color);
+  color: #FFF;
+}
+.page-sort-dash {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.page-sort-dash .page-sort-select {
+  width: 100px;
+  height: 36px;
+  background-color: #f9f9f9;
+  color: #000;
+  outline: none;
+  border: 1px solid #d9d9d9;
+  text-align: center;
+  font-size: 14px;
+  margin:0px 15px;
+  padding: 0px;
+  font-weight: 400;
+  line-height: 36px;
+}
+.page-sort-dash .page-sort-input {
+  width: 40px;
+  height: 36px;
+  background-color: #f9f9f9;
+  color: #000;
+  outline: none;
+  border: 1px solid #d9d9d9;
+  font-size: 14px;
+  padding: 0px;
+  font-weight: 400;
+  text-align: center;
+  line-height: 36px;
+}
+.page-sort-dash span {
+  font-size: 15px;
+  padding-right: 5px;
+}
+.dash-disabled {
+  background-color: #FFF;
+  color: #000;
+  cursor: not-allowed;
+}
+
+@media screen and (max-width: 768px) {
+  .pagination-content-dash {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}

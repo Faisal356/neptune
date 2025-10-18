@@ -1,0 +1,323 @@
+.dashboardMain {
+  flex: 1 0 100%;
+  padding: 10px;
+  background-color: #fff;
+  height: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  color: #666;
+  margin: 0px 10px;
+}
+
+.active {
+  color: #1890ff;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #1890ff;
+}
+
+.tabButton {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tabButton button,
+.tabButton select {
+  width: auto;
+  height: 35px;
+  background-color: var(--light-main-color);
+  text-align: center;
+  padding: 0px 10px;
+  border: none;
+  outline: none;
+  color: #000;
+  font-size: 16px;
+}
+
+.tabButton button .active,
+.tabButton select .active {
+  background-color: var(--main-color);
+}
+
+.moduleCard {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  gap: 15px;
+}
+
+.moduleCard .card {
+  width: clamp(200px, 200px, 100%);
+  flex-grow: 1;
+  background-color: #FFF;
+  border-radius: 4px;
+  height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.card h3 {
+  font-size: 32px;
+  color: #000;
+}
+
+.card h2 {
+  font-size: 32px;
+  color: var(--main-color);
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+/* Time range container */
+.timeRange {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 30px;
+}
+
+.timeRange div:first-child button {
+  background-color: white;
+  letter-spacing: 0.4px;
+  padding: 10px;
+}
+
+/* Date range picker styling */
+.dateRange {
+  padding: 5px 5px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+}
+
+.dateRangeContainer>input {
+  height: 40px;
+  width: 300px;
+  padding: 10px;
+}
+
+/* Content container */
+.content {
+  flex: 1 0 49%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.chartContainer {
+  display: flex;
+  min-height: 380px;
+  margin: 20px 0px;
+  gap: 20px;
+}
+
+.chartHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chartHeading h2,
+.tokenHead h2 {
+  font-size: 32px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.chartHeading h2:last-child {
+  margin-right: auto;
+}
+
+.tokenHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.tokenHead select {
+  width: auto;
+  height: 35px;
+  outline: none;
+  border: 2px solid #d9d9d9;
+  border-radius: 4px;
+  text-align: center;
+  padding-left: 20px;
+}
+
+.piDonut {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.piDonutContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.piDonutCount {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+  margin: 40px 15px;
+}
+
+.piDonutCount div {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  gap: 10px;
+}
+
+.piDonutCount div:first-child span:first-child {
+  width: 15px;
+  height: 15px;
+  background-color: var(--main-color);
+  border-radius: 2px;
+}
+
+.piDonutCount div:last-child span:first-child {
+  width: 15px;
+  height: 15px;
+  background-color: var(--light-main-color);
+  border-radius: 2px;
+}
+
+.piDonutCount div:last-child span:last-child {
+  display: block;
+  min-width: auto;
+}
+
+.piDonutContent:last-child h2 {
+  font-size: 18px;
+  text-align: center;
+}
+
+.piDonutContent:last-child h6 {
+  color: var(--text-gray-color);
+  text-align: center;
+  padding-bottom: 20px;
+  font-size: 15px;
+}
+
+.piDonutData {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 120px;
+  height: 60px;
+  background-color: var(--light-main-color);
+  padding: 10px;
+  margin: 10px;
+  text-align: center;
+}
+
+.piDonut h2 {
+  font-size: 32px;
+  color: #000;
+  font-weight: 500;
+}
+
+.piDonut div:first-child {
+  display: flex;
+  flex: 1 0 30%;
+}
+
+.piDonut div:last-child {
+  flex: 2 0 70%;
+}
+
+@media screen and (max-width:1440px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .chartContainer {
+    flex-direction: column;
+  }
+
+  .content {
+    width: 100%;
+    height: auto;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tab {
+    justify-items: center;
+  }
+
+  .timeRange {
+    margin-top: 20px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dateRangeContainer>input {
+    width: 100%;
+    margin: 10px 0px;
+  }
+
+  .piDonut {
+    flex-direction: column;
+    margin: 40px auto;
+  }
+
+  .dateRangeSeparator {
+    display: none;
+  }
+
+  .piDonut div:first-child {
+    display: flex;
+    width: 100%;
+  }
+
+  .piDonut div:last-child {
+    width: 100%;
+  }
+
+  .moduleCard {
+    flex-direction: column;
+  }
+
+  .moduleCard .card {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width:575px) {
+  .timeRange div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}

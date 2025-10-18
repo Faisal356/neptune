@@ -1,0 +1,204 @@
+.chatsidebar {
+  width: 310px;
+  height: calc(100vh - 60px);
+  position: fixed;
+  left: 0;
+  background-color: #FFF;
+}
+
+.logo {
+  font-weight: 500;
+  font-size: 18px;
+  color: #000;
+  cursor: pointer;
+}
+
+.chatSidebarOpenWidth {
+  width: 310px;
+  transition: width 0.3s ease;
+}
+
+.chatSidebarClosedWidth {
+  width: 70px;
+  transition: width 0.3s ease;
+}
+
+.flexContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  margin-left: 5px;
+  margin: 10px 0px;
+  vertical-align: middle;
+  gap: 10px;
+}
+
+.upperIcon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.upperIcon svg {
+  font-size: 24px;
+  color: #000;
+}
+
+.midIconHead {
+  padding: 0px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebarToggleStyle {
+  display: inline-flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin: 20px;
+}
+
+.flexContainer>svg {
+  margin: 0;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.flexContainer span {
+  font-size: 18px;
+  padding-left: 10px;
+}
+
+.icon {
+  margin-right: 8px;
+}
+
+.chat-button {
+  background-color: var(--main-color);
+  margin-right: 20px;
+  margin-top: 10px;
+  border-radius: 50%;
+  height: 40px;
+  padding: 0px 10px;
+  line-height: 40px;
+  cursor: pointer;
+  text-align: center;
+  width: 40px;
+}
+
+.chat-button svg {
+  color: #fff;
+  font-size: 24px;
+}
+
+.dividerContainer {
+  display: flex;
+  align-items: center;
+  margin-left: 15px;
+  gap: 10px;
+}
+
+.divider {
+  width: 80%;
+  border-bottom: 2px solid #ccc;
+}
+
+.divider2 {
+  width: 75%;
+  border-bottom: 2px solid #ccc;
+}
+
+.recentText {
+  color: rgba(149, 149, 149, 1);
+  font-weight: normal;
+}
+
+.prompts {
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.prompt-list {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+  padding: 5px;
+  justify-content: space-between;
+}
+
+.itemPlaceholder {
+  background-color: var(--light-gray);
+  border-radius: 12px;
+  animation: leftToRight 1s infinite alternate;
+  width: 100%;
+  height: 50px;
+  margin: 15px 0px;
+}
+
+.prompt-list span {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  color: #262626;
+  font-size: 16px;
+}
+
+.prompt-list.activeSession {
+  background-color: var(--light-gray);
+  border-radius: 12px;
+  height: auto;
+}
+
+.prompt-icon {
+  font-size: 20px;
+  cursor: pointer;
+  margin-right: 8px;
+  color: #CF1322;
+}
+
+.prompts::-webkit-scrollbar {
+  width: 10px;
+}
+
+.prompts::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.prompts::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+.prompts::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+@keyframes leftToRight {
+  0% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .chatsidebar {
+    top: 60px;
+    bottom: 0;
+    height: 100vh;
+    z-index: 999;
+  }
+}

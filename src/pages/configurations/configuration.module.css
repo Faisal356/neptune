@@ -1,0 +1,114 @@
+.configurations {
+  background-color: var(--light-gray);
+  height: calc(100vh - 68px);
+  padding: 40px;
+}
+.config-model {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.config-model h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+.model-icon {
+  font-size: 24px;
+}
+.temperature-section,
+.token-section {
+  margin-top: 4px;
+}
+.temperature,
+.token {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.token{
+  margin-top:7px;
+}
+.temperature > span,.token > span {
+  position: relative;
+  left: 40%;
+  transform: translate(-40%, 0%);
+}
+.temperature-output,
+.token-output {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.model-select {
+  margin-top: 3px;
+  display: flex;
+  flex-direction: column;
+}
+.model-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.model-values {
+  width: 100%;
+  height: 45px;
+  background-color: #FFFFFF;
+  margin-top: 10px;
+  outline: none;
+  border: none;
+}
+.apply-model{
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+.apply-model span{
+  padding-bottom:10px;
+}
+.apply-model button{
+  width:120px;
+  height: 45px;
+  border: none;
+  outline: none;
+  background-color: #000;
+  color:#FFF;
+  margin-top:10px;
+  cursor: pointer;
+}
+.range {
+  display: flex;
+  align-items: center;
+  height: 1.5rem;
+}
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 15px;
+  background: var(--light-main-color);
+  border-radius: 16px;
+}
+
+input[type="range"]::-moz-range-track {
+  height: 15px;
+  background: var(--main-color);
+  border-radius: 16px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 15px;
+  width: 15px;
+  background-color: #fff;
+  border-radius: 50%;
+  border: 2px solid var(--main-color);
+  box-shadow: -1480px 0 0 1480px var(--main-color);
+}
